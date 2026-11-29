@@ -1,6 +1,6 @@
 {
   "channelId": "UCWnTWOcecxIeXBY5UNfw16Q",
-  "updatedAt": "2026-11-22T09:52:46+00:00",
+  "updatedAt": "2026-11-29T02:33:31+00:00",
   "longform": [
     {
       "id": "mcgSQfl7-hc",
@@ -47,6 +47,13 @@
   ],
   "shorts": [
     {
+      "id": "x16yNyn7g64",
+      "title": "\"Don’t feed the hand that bites you\"",
+      "published": "2026-11-29T00:00:33+00:00",
+      "url": "https://www.youtube.com/shorts/x16yNyn7g64",
+      "thumbnail": "https://i.ytimg.com/vi/x16yNyn7g64/oar2.jpg"
+    },
+    {
       "id": "ivCHDakBga0",
       "title": "Donations to the Church",
       "published": "2026-10-21T15:00:04+00:00",
@@ -80,13 +87,6 @@
       "published": "2026-10-17T15:00:09+00:00",
       "url": "https://www.youtube.com/shorts/qEt_MNY1nTc",
       "thumbnail": "https://i.ytimg.com/vi/qEt_MNY1nTc/oar2.jpg"
-    },
-    {
-      "id": "easIWG78668",
-      "title": "Brain Slipping Out",
-      "published": "2026-10-16T15:00:12+00:00",
-      "url": "https://www.youtube.com/shorts/easIWG78668",
-      "thumbnail": "https://i.ytimg.com/vi/easIWG78668/oar2.jpg"
     }
   ],
   "featuredPlaylist": {
