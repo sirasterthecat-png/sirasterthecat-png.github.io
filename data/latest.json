@@ -1,6 +1,6 @@
 {
   "channelId": "UCWnTWOcecxIeXBY5UNfw16Q",
-  "updatedAt": "2026-11-29T02:33:31+00:00",
+  "updatedAt": "2026-11-30T23:17:09+00:00",
   "longform": [
     {
       "id": "mcgSQfl7-hc",
@@ -47,6 +47,13 @@
   ],
   "shorts": [
     {
+      "id": "4BUsh_jf2Ns",
+      "title": "A Small Loan of a Million Dollars",
+      "published": "2026-11-30T13:38:20+00:00",
+      "url": "https://www.youtube.com/shorts/4BUsh_jf2Ns",
+      "thumbnail": "https://i.ytimg.com/vi/4BUsh_jf2Ns/oar2.jpg"
+    },
+    {
       "id": "x16yNyn7g64",
       "title": "\"Don’t feed the hand that bites you\"",
       "published": "2026-11-29T00:00:33+00:00",
@@ -80,13 +87,6 @@
       "published": "2026-10-18T15:00:19+00:00",
       "url": "https://www.youtube.com/shorts/huWJaAaO7VM",
       "thumbnail": "https://i.ytimg.com/vi/huWJaAaO7VM/oar2.jpg"
-    },
-    {
-      "id": "qEt_MNY1nTc",
-      "title": "Stick to Easy Stuff",
-      "published": "2026-10-17T15:00:09+00:00",
-      "url": "https://www.youtube.com/shorts/qEt_MNY1nTc",
-      "thumbnail": "https://i.ytimg.com/vi/qEt_MNY1nTc/oar2.jpg"
     }
   ],
   "featuredPlaylist": {
