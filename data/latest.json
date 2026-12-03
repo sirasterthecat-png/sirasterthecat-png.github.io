@@ -1,6 +1,6 @@
 {
   "channelId": "UCWnTWOcecxIeXBY5UNfw16Q",
-  "updatedAt": "2026-12-02T10:40:42+00:00",
+  "updatedAt": "2026-12-03T12:56:34+00:00",
   "longform": [
     {
       "id": "mcgSQfl7-hc",
@@ -47,6 +47,13 @@
   ],
   "shorts": [
     {
+      "id": "8XRCoK2NOzM",
+      "title": "My Ship Is Attacking Itself",
+      "published": "2026-12-03T00:00:09+00:00",
+      "url": "https://www.youtube.com/shorts/8XRCoK2NOzM",
+      "thumbnail": "https://i.ytimg.com/vi/8XRCoK2NOzM/oar2.jpg"
+    },
+    {
       "id": "PAfKR3dsE2Q",
       "title": "Geomin’s Basement",
       "published": "2026-12-02T00:00:30+00:00",
@@ -80,13 +87,6 @@
       "published": "2026-10-21T15:00:04+00:00",
       "url": "https://www.youtube.com/shorts/ivCHDakBga0",
       "thumbnail": "https://i.ytimg.com/vi/ivCHDakBga0/oar2.jpg"
-    },
-    {
-      "id": "5_YwkHD4c7I",
-      "title": "I Blew Up His Ship",
-      "published": "2026-10-20T15:00:12+00:00",
-      "url": "https://www.youtube.com/shorts/5_YwkHD4c7I",
-      "thumbnail": "https://i.ytimg.com/vi/5_YwkHD4c7I/oar2.jpg"
     }
   ],
   "featuredPlaylist": {
